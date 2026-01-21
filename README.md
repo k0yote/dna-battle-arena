@@ -2,7 +2,7 @@
 
 A cyberpunk-themed auto-battler where unique DNA strings determine your character's stats, appearance, and destiny. Battle against generated opponents, harvest their genetic code, and breed new mutants to create the ultimate specimen.
 
-![DNA Battle Arena Screenshot](https://via.placeholder.com/800x450?text=DNA+Battle+Arena+Preview)
+![DNA Battle Arena Screenshot](./assets/gameplay-screenshot.png)
 
 ## 🧬 Features
 
